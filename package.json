@@ -1,0 +1,36 @@
+{
+  "name": "dsh-adspower-m2-host",
+  "version": "0.1.0",
+  "description": "Host-side bootstrap provider (adspowerM2Bootstrap) for the AdsPower M2 material extension of dsh-adspower",
+  "main": "index.cjs",
+  "type": "commonjs",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dearbld/dsh-adspower-m2-host.git"
+  },
+  "keywords": [
+    "dsh",
+    "cordis",
+    "plugin",
+    "adspower",
+    "bootstrap",
+    "browser-automation"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "index.cjs",
+    "bootstrap-provider.cjs",
+    "host-facts.cjs",
+    "adapter.cjs",
+    "shared.cjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "peerDependencies": {
+    "@deepseek-ai/dsh": ">=0.1.0",
+    "dsh-adspower": ">=0.3.0"
+  }
+}

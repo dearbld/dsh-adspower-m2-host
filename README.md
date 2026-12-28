@@ -57,6 +57,22 @@ example `dsh plugin --profile <name> add <spec>` (the command forwards to pnpm i
 directory), or as a dependency of the profile's `package.json`. Both packages must end up in one
 `node_modules` tree.
 
+### From source (currently available)
+
+```bash
+dsh plugin --profile web add git+https://github.com/dearbld/dsh-adspower-m2-host.git
+```
+
+The spec is the GitHub repository address. DSH runs pnpm in the profile directory to fetch the package from git and checks the package's bundle declaration.
+
+### From npm (not yet published)
+
+```bash
+dsh plugin --profile web add dsh-adspower-m2-host
+```
+
+This package is not on npm yet; use the source install above. The command will work once the package is published to the npm registry. The `package.json` dependency form resolves from the npm registry too, so it also only works after publication.
+
 ## Mount order (required)
 
 **This plugin must be mounted and activated before `dsh-adspower`.**
